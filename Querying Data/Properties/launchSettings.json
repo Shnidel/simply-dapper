@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Querying Data": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DAPPERCOURSECONNECTIONSTRING": "Data Source=localhost; Initial Catalog=AdventureWorksLT2022; User Id=sa; Password=04]eS9/BExU3; TrustServerCertificate=True;"
+      }
+    }
+  }
+}

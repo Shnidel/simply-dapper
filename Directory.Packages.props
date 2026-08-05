@@ -6,5 +6,6 @@
   <ItemGroup>
     <PackageVersion Include="Dapper" Version="2.1.79" />
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.0.2" />
+    <PackageVersion Include="Z.Dapper.Plus" Version="9.3.3" />
   </ItemGroup>
 </Project>

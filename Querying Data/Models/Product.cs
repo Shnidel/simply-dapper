@@ -10,6 +10,7 @@ public class Product
     public decimal ListPrice { get; set; }
     public string? Size { get; set; }
     public decimal? Weight { get; set; }
+    public int? ProductCategoryId { get; set; }
     public int? ProductModelId { get; set; }
     public DateTime SellStartDate { get; set; }
     public DateTime? SellEndDate { get; set; }
